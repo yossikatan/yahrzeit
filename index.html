@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>נר זיכרון | ימי אזכרה לנפטרים</title>
+  <meta name="description" content="אתר ימי אזכרה לנפטרים — הזכרת נשמות, ימי אזכרה עבריים וספר זיכרון אישי לכל משפחה">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;400;500;700&family=Heebo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <svg class="brand-candle" viewBox="0 0 24 32" aria-hidden="true">
+          <rect x="10" y="12" width="4" height="18" rx="1" fill="#e8d9b8"/>
+          <rect x="10" y="12" width="4" height="4" rx="1" fill="#d4c39a"/>
+          <path class="flame" d="M12 2c2.5 3 4 5.5 4 8a4 4 0 0 1-8 0c0-1 .4-2 1-2.8C9.4 8.6 10 9.4 10 10.5 10.6 9 11 6 12 2z" fill="#f5b942"/>
+        </svg>
+        <span>נר זיכרון</span>
+      </a>
+      <nav class="main-nav">
+        <a href="index.html" aria-current="page">דף הבית</a>
+        <a href="upcoming.html">ימי אזכרה קרובים</a>
+        <a href="memorials.html">ספר הזיכרון</a>
+        <a class="nav-add" href="add.html">הוספת אזכרה</a>
+        <a class="nav-mine" href="mine.html">האזכרות שלי</a>
+        <a class="nav-register" href="register.html">הרשמה</a>
+        <a class="nav-auth" href="login.html">התחברות</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ===== Hero ===== -->
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-candle" aria-hidden="true">
+          <svg viewBox="0 0 120 220">
+            <defs>
+              <radialGradient id="flameGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#ffd97a" stop-opacity="0.9"/>
+                <stop offset="100%" stop-color="#ffd97a" stop-opacity="0"/>
+              </radialGradient>
+              <linearGradient id="wax" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#e9dcc0"/>
+                <stop offset="50%" stop-color="#f7efdd"/>
+                <stop offset="100%" stop-color="#d9c8a4"/>
+              </linearGradient>
+            </defs>
+            <ellipse class="glow" cx="60" cy="55" rx="55" ry="55" fill="url(#flameGlow)"/>
+            <path class="flame-outer" d="M60 8c10 13 16 22 16 32a16 16 0 0 1-32 0c0-4 1.6-8 4-11.5C50.4 33 53 36 53 41c2-3.5 3-8 3-13 2.4-4.5 4-9.5 4-19z" fill="#ff9d2e"/>
+            <path class="flame-inner" d="M60 22c5 7 8 11 8 16a8 8 0 0 1-16 0c0-2 .8-4 2-5.5C55 34 56.5 36 56.5 39c1-1.7 1.5-4 1.5-6.5 1.2-2.2 2-4.5 2-10.5z" fill="#ffe9a8"/>
+            <rect x="52" y="70" width="16" height="8" rx="2" fill="#8a6d3b"/>
+            <rect x="48" y="76" width="24" height="130" rx="6" fill="url(#wax)"/>
+            <rect x="48" y="76" width="24" height="10" rx="5" fill="#cbb88d"/>
+            <line x1="60" y1="76" x2="60" y2="206" stroke="#cbb88d" stroke-width="1" opacity="0.5"/>
+          </svg>
+        </div>
+        <h1>ימי אזכרה לנפטרים</h1>
+        <p class="hero-sub">הזכרת נשמות אהובות — חישוב אוטומטי של ימי אזכרה עבריים, תזכורות לסמוך וספר זיכרון אישי לכל משפחה.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary nav-add" href="add.html">הוספת אזכרה חדשה</a>
+          <a class="btn btn-ghost" href="upcoming.html">לימי האזכרה הקרובים</a>
+          <a class="btn btn-ghost" href="register.html">הרשמה לאתר</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Upcoming preview ===== -->
+    <section id="upcoming" class="section">
+      <div class="container">
+        <h2 class="section-title">ימי אזכרה שלך בשבוע הקרוב</h2>
+        <p class="section-sub">האזכרות שלכם שיחולו בשבעת הימים הקרובים, מחושבות על פי הלוח העברי.</p>
+        <div id="upcoming-list" class="upcoming-grid" data-days="7" data-owner-only aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section id="about" class="section section-alt">
+      <div class="container container-narrow about">
+        <h2 class="section-title">אודות ימי אזכרה</h2>
+        <p>יום אזכרה (יארצייט) הוא היום העברי הקלנדרי של פטירת אדם, הנצבר מדי שנה במועד שחל בו מותו. לפי המנהג, ביום זה מדליקים נר נשמה ומקיימים אזכרה, לימוד זכות ותפילה לעילוי נשמת הנפטר/ת.</p>
+        <p>באתר זה ניתן לשמור את פרטי יקיריכם בספר זיכרון אישי השמור בדפדפן שלכם, ולקבל תזכורת ליום האזכרה הבא בכל שנה — כולל חישוב מדויק של תאריכים עבריים כמו אדר א׳/ב׳ וחשבונות חשון–כסלו.</p>
+        <p class="about-note">הנתונים נשמרים מקומית במכשיר שלכם בלבד ואינם מועברים לשום שרת.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>נר זיכרון — ימי אזכרה לנפטרים</p>
+      <p class="footer-small">חישובי הלוח העברי בוצעו באמצעות <code>@hebcal/hdate</code> (רישיון GPLv2).</p>
+    </div>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

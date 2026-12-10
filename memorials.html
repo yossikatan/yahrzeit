@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ספר הזיכרון | נר זיכרון</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;400;500;700&family=Heebo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <svg class="brand-candle" viewBox="0 0 24 32" aria-hidden="true">
+          <rect x="10" y="12" width="4" height="18" rx="1" fill="#e8d9b8"/>
+          <rect x="10" y="12" width="4" height="4" rx="1" fill="#d4c39a"/>
+          <path class="flame" d="M12 2c2.5 3 4 5.5 4 8a4 4 0 0 1-8 0c0-1 .4-2 1-2.8C9.4 8.6 10 9.4 10 10.5 10.6 9 11 6 12 2z" fill="#f5b942"/>
+        </svg>
+        <span>נר זיכרון</span>
+      </a>
+      <nav class="main-nav">
+        <a href="index.html">דף הבית</a>
+        <a href="upcoming.html">ימי אזכרה קרובים</a>
+        <a href="memorials.html" aria-current="page">ספר הזיכרון</a>
+        <a class="nav-add" href="add.html">הוספת אזכרה</a>
+              <a class="nav-mine" href="mine.html">האזכרות שלי</a>
+        <a class="nav-register" href="register.html">הרשמה</a>
+        <a class="nav-auth" href="login.html">התחברות</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section page-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h1 class="page-title">ספר הזיכרון</h1>
+            <p class="section-sub">כל אזכרה מוצגת עם תאריך הפטירה ותאריך האזכרה הבא. לחצו על כפתור הנר להדלקה.</p>
+          </div>
+          <input id="memorial-search" type="search" class="search" placeholder="חיפוש לפי שם…" aria-label="חיפוש אזכרה">
+        </div>
+        <div id="memorial-grid" class="memorial-grid" aria-live="polite"></div>
+        <p id="memorial-empty" class="empty memorial-empty" hidden>לא נמצאו אזכרות התואמות לחיפוש.</p>
+        <div class="view-all-wrap">
+          <a class="btn btn-primary btn-small nav-add" href="add.html">הוספת אזכרה חדשה</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>נר זיכרון — ימי אזכרה לנפטרים</p>
+      <p class="footer-small">חישובי הלוח העברי בוצעו באמצעות <code>@hebcal/hdate</code> (רישיון GPLv2).</p>
+    </div>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
